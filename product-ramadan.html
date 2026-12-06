@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pop Cake – Secret Cake</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/shop.css">
+</head>
+<body data-page="shop">
+<div id="cursor"></div>
+<div id="cursor-follow"></div>
+<div class="toast" id="toast"></div>
+<div class="cart-overlay" id="cart-overlay"></div>
+<div class="cart-drawer" id="cart-drawer">
+  <div class="cart-header">
+    <h2>Mon Panier</h2>
+    <button class="cart-close" id="cart-close">✕</button>
+  </div>
+  <div class="cart-body" id="cart-body">
+    <div class="cart-empty">
+      <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+      <p>Votre panier est vide</p>
+    </div>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total-row">
+      <span class="cart-total-label">Commande sur mesure</span>
+      <span class="cart-total-note">Prix sur devis</span>
+    </div>
+    <button class="cart-checkout-btn" id="cart-checkout" onclick="window.location.href='contact.html'">
+      ✦ Envoyer ma commande ✦
+    </button>
+  </div>
+</div>
+<nav id="navbar">
+  <a class="nav-logo" href="index.html">
+    <img data-logo src="" alt="Secret Cake">
+    <span>Secret Cake</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html"   data-page="home">Accueil</a></li>
+    <li><a href="shop.html"    data-page="shop">Boutique</a></li>
+    <li><a href="about.html"   data-page="about">À propos</a></li>
+    <li><a href="contact.html" data-page="contact">Contact</a></li>
+    <li>
+      <button class="cart-btn" id="cart-btn" aria-label="Panier">
+        <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        Panier
+        <span class="cart-badge" id="cart-badge">0</span>
+      </button>
+    </li>
+  </ul>
+</nav>
+
+
+<div class="product-wrapper">
+  <a class="breadcrumb" href="shop.html">← Retour à la boutique</a>
+  <div class="product-layout">
+    <div class="product-img-wrap">
+      <img id="prod-img" src="" alt="Pop Cake">
+    </div>
+    <div class="product-info">
+      <span class="section-label">Tendance & Moderne</span>
+      <h1>Pop Cake</h1>
+      <p class="product-desc">Élégant et contemporain, le Pop Cake se distingue par ses sphères sculptées en 3D et ses détails métallisés. Un gâteau qui fait sensation et surprend à chaque découverte.</p>
+      <div class="ingredients-block">
+        <h4>Compositions disponibles</h4>
+        <div class="tags">
+          <span class="tag">Sphères 3D</span><span class="tag">Or chromé</span><span class="tag">Rose gold</span><span class="tag">Perles</span><span class="tag">Lettrage doré</span><span class="tag">Baby shower</span>
+        </div>
+      </div>
+      <p class="product-note">Idéal pour gender reveal & baby shower · Sur commande</p>
+      <button class="product-order-btn" id="add-btn"
+        onclick="addToCart()">
+        <span>✦</span> Ajouter au panier <span>✦</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-bottom">
+    <span>© 2025 Secret Cake. Tous droits réservés.</span>
+    <span>Pâtisserie Artisanale · Tunis</span>
+  </div>
+</footer>
+<script src="js/images-data.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script>
+const PRODUCT = { name: 'Pop Cake', category: 'Tendance & Moderne', imgKey: 'pop_cake' };
+
+document.addEventListener('DOMContentLoaded', () => {
+  document.getElementById('prod-img').src = IMG[PRODUCT.imgKey];
+});
+
+function addToCart() {
+  const btn = document.getElementById('add-btn');
+  Cart.add(PRODUCT.name, PRODUCT.category, IMG[PRODUCT.imgKey]);
+  btn.innerHTML = '<span>✓</span> Ajouté ! <span>✓</span>';
+  btn.classList.add('added');
+  setTimeout(() => {
+    btn.innerHTML = '<span>✦</span> Ajouter au panier <span>✦</span>';
+    btn.classList.remove('added');
+  }, 2000);
+}
+</script>
+</body>
+</html>

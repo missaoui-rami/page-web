@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commande – Secret Cake</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond&family=Jost&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/shop.css">
+
+</head>
+
+<body data-page="checkout">
+    <div id="cursor"></div>
+    <div id="cursor-follow"></div>
+    <!-- NAVBAR (copie comme tes autres pages) -->
+    <nav id="navbar">
+        <a class="nav-logo" href="index.html">
+            <img data-logo src="secret-cake.jpg" alt="Secret Cake">
+            <span>Secret Cake</span>
+        </a>
+    </nav>
+
+    <!-- CONTENU -->
+    <div class="product-wrapper">
+
+        <h1 class="section-title">Votre Commande 📦✨</h1>
+
+
+
+        <!-- 👤 Infos client -->
+        <div class="ingredients-block">
+            <h4>👤 Informations client</h4>
+
+            <input type="text" placeholder="Nom & prénom" class="input"><br><br>
+            <input type="text" placeholder="Numéro de téléphone" class="input"><br><br>
+            <input type="text" placeholder="Adresse de livraison" class="input"><br><br>
+        </div>
+
+        <!-- 🚚 Livraison -->
+        <div class="ingredients-block">
+            <h4>🚚 Mode de livraison</h4>
+
+            <select class="input">
+                <option>Livraison à domicile</option>
+                <option>Retrait en boutique</option>
+            </select>
+        </div>
+
+        <!-- 💳 Paiement -->
+        <div class="ingredients-block">
+            <h4>💳 Mode de paiement</h4>
+
+            <select class="input">
+                <option>Paiement à la livraison</option>
+                <option>D17 / Flouci</option>
+            </select>
+        </div>
+
+        <!-- 💬 Personnalisation -->
+        <div class="ingredients-block">
+            <h4>💬 Personnalisation</h4>
+
+            <textarea placeholder="Message sur le gâteau / Couleur / Détails..." class="input"
+                style="height:100px;"></textarea>
+        </div>
+
+        <!-- BOUTON -->
+        <button class="product-order-btn">
+            ✦ Confirmer ma commande ✦
+        </button>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer sc-footer">
+        <div class="sc-footer-inner">
+
+            <!-- Brand -->
+            <div class="sc-footer-brand">
+                <div class="sc-footer-logo">✦</div>
+                <h3>Secret Cake</h3>
+                <p>Pâtisserie artisanale sur mesure.<br>Chaque gâteau raconte une histoire.</p>
+                <div class="sc-footer-divider"></div>
+                <p class="sc-footer-addr">📍 Tunis, Tunisie</p>
+            </div>
+
+            <!-- Links -->
+            <div class="sc-footer-col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="shop.html">Boutique</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact & Social -->
+            <div class="sc-footer-col">
+                <h4>Nous trouver</h4>
+                <div class="sc-social-links">
+
+                    <!-- Instagram -->
+                    <a class="sc-social-btn sc-instagram" href="https://www.instagram.com/secret_cake3" target="_blank"
+                        rel="noopener" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                            <circle cx="12" cy="12" r="4.5" />
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                        </svg>
+                        <span>@secret_cake3</span>
+                    </a>
+
+                    <!-- Facebook -->
+                    <a class="sc-social-btn sc-facebook" href="https://www.facebook.com/profile.php?id=61561197180823"
+                        target="_blank" rel="noopener" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+                        </svg>
+                        <span>Secret Cake</span>
+                    </a>
+
+                    <!-- WhatsApp -->
+                    <a class="sc-social-btn sc-whatsapp" href="https://wa.me/21624970041" target="_blank" rel="noopener"
+                        aria-label="WhatsApp">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+                            <path
+                                d="M12 0C5.373 0 0 5.373 0 12c0 2.123.558 4.116 1.535 5.845L.057 23.59a.75.75 0 00.914.914l5.744-1.478A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.716 9.716 0 01-4.964-1.364l-.355-.212-3.681.946.963-3.576-.232-.368A9.717 9.717 0 012.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z" />
+                        </svg>
+                        <span>+216 24 970 041</span>
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="sc-footer-bottom">
+            <span>© 2025 Secret Cake · Tous droits réservés</span>
+            <span class="sc-footer-heart">Fait avec ✦ à Tunis</span>
+        </div>
+    </footer>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- SCRIPT POUR AFFICHER PANIER -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            const items = JSON.parse(localStorage.getItem('sc_cart') || '[]');
+            const container = document.getElementById('cart-summary');
+
+            if (items.length === 0) {
+                container.innerHTML = "<p>Votre panier est vide</p>";
+                return;
+            }
+
+            container.innerHTML = items.map(item => `
+    <p><strong>${item.name}</strong> × ${item.qty}</p>
+  `).join('');
+        });
+    </script>
+
+</body>
+
+</html>
